@@ -1,4 +1,7 @@
 <div align="center">
+  <img width="256" height="256" alt="Every asset of the game culminated in a single screenshot." src="https://github.com/user-attachments/assets/031ae0c3-737c-42b1-8b68-a1b68f9826c5"/>
+  
+  <sub><em>Every contribution made by the community culminated in a single screenshot. Made by Mimicry (check contributors list).</em></sub>
   <h1>
     Baldi's Basics Times (Remastered)
   </h1>
@@ -72,73 +75,73 @@ I will not be producing this port myself. However, because *Times* is MIT-licens
 
 ### Contributors
 
-As mentioned multiple times, this project wouldn't reach its peak without the contribution of many developers and artists. Here's a list with their names and what they've contributed to:
+As mentioned multiple times, this project wouldn't reach its peak without the contribution of many developers and artists. **If you're willing to fork this project, ensure to include this list!**
+
+Below is a list of every contributor:
                                                     
-- [32smackaroons](https://gamebanana.com/members/4044331) — Contributed a batch of new posters.
-- [AdvancedDasher](https://gamebanana.com/members/2391343) — Added the ceiling texture and the Speed Potion item.
-- [Alex Director (RECENT)](https://gamebanana.com/members/3586700) — Provided stall door sounds, new posters, and served as an audio/texture maker.
-- [AlexBW145](https://gamebanana.com/members/1789398) — Implemented the Happy Holiday coal mechanic and beta tested.
+- [32smackaroons](https://gamebanana.com/members/4044331) — contributed new posters for the mod.
+- [AdvancedDasher](https://gamebanana.com/members/2391343) — created the ceiling texture and the Speed Potion item.
+- [AlexBW145](https://gamebanana.com/members/1789398) — designed the Happy Holiday coal mechanic and also served as a beta tester.
+- [Alex Director (RECENT)](https://gamebanana.com/members/3586700) — made stall-door sounds, new posters, and additional audio/texture work.
 <details>
 <summary>Click to expand the full contributor list...</summary>
-  
-- [Andrey2345](https://gamebanana.com/members/2016903) — Added Hot Chocolate, the Invisibility Controller, and the Freezing Event.
-- [B-Side Skid](https://gamebanana.com/members/1879552) — Contributed School Themes, The Watcher, elevator music themes, new room variants, and new items; also beta tested.
-- [BaldiBall](https://gamebanana.com/members/2128762) — Created "llaB idlaB."
-- [bigthinker373](https://gamebanana.com/members/2910776) — Suggested Quiker sprites and the Crazy Clock idea.
-- [bladiFaan](https://gamebanana.com/members/3082331) — Added posters, new school musics, and new room layouts.
-- [Blin222](https://gamebanana.com/members/3615476) — Added Ser Oran, improved the cold event, and improved/added many posters.
-- [Busybody64](https://gamebanana.com/members/2661873) — Added new room variants.
-- [Chikipi](https://gamebanana.com/members/3347390) — Added new items and the Earthquake event.
-- [Cottykot](https://gamebanana.com/members/3239686) — Contributed new posters.
-- [CrystaltheProtogen](https://gamebanana.com/members/3447015) — Contributed new posters.
-- [Darksky_27](https://gamebanana.com/members/2656377) — Created the Coach Dribble character and new posters; also beta tested.
-- [eeveelover42069](https://gamebanana.com/members/1764838) — Added the Wedge item and new chocolate and water YTPs.
-- [Eggdipie](https://gamebanana.com/members/1752530) — Served as a beta tester.
-- [ElderberryStarz](https://gamebanana.com/members/3525333) — Contributed new posters.
-- [Excavator Man](https://gamebanana.com/members/3233615) — Added new big and cool room variants, new decorations, and made Mr. Kreye.
-- [Filename3](https://gamebanana.com/members/1703348) — Contributed Pencil Boy, the Pencil Item, and Chef Joe from BBIALBOE.
-- [GrandGames](https://gamebanana.com/members/2094582) — Added Stunly, Computer Room assets, the Soap item idea, and Light Switches; also beta tested.
-- [haha funny](https://gamebanana.com/members/2894249) — Added Baldi's Super Energy Drink and the Golden Quarter.
-- [humanpersonfromearth](https://gamebanana.com/members/3329780) — Added new posters and new room layouts.
-- [ilikeoranges445](https://gamebanana.com/members/3630224) — Added a new wall texture for the Abandoned Room.
-- [Iren-](https://gamebanana.com/members/3507219) — Provided female voice acting.
-- [ItzChalkleslol](https://gamebanana.com/members/3667012) — Contributed new posters.
-- [Jofitzy](https://gamebanana.com/members/2761045) — Added windows in Special Rooms, the Numball popping animation, and more.
-- Junk (Discord) — Suggested the Focus Room idea and created the Ink Artist.
-- [L1MBO](https://gamebanana.com/members/3420539) — Added Rotten Cheese.
-- [Letspartythefunishere](https://gamebanana.com/members/3338763) — Added new room variants and a bunch of items (see update log).
-- [Lither](https://gamebanana.com/members/3165945) — Added new room layouts, the Past Hologram event, and Penny the Spelling Teacher.
-- [M.S.F](https://gamebanana.com/members/3356904) — Contributed the Pix character, Glue Boy's redesign, Bubbly, the Focus Room's side character, Quiker, and Mugh; also beta tested.
-- [Master_64](https://gamebanana.com/members/2083941) — Suggested the Exit Sign idea.
-- [Matiaszxxz](https://gamebanana.com/members/3991490) — Created Mr. Molar and posters.
-- [MissingTextureMan101](https://gamebanana.com/members/1665049) — Provided the Baldi Dev API and Level Editor; also beta tested.
-- [mystman12](https://gamebanana.com/members/1656615) — Voice actor of Baldi and Principal of the Thing.
-- [OLI le Oil](https://gamebanana.com/members/2770527) — Suggested the Camera Stand character idea.
-- [PixelGuy](https://gamebanana.com/members/1713226) — Key author and programmer/developer of the mod.
-- [Playg4meyt](https://gamebanana.com/members/3372913) — Added new room variants, new posters, and a new wall texture.
-- [PurpleTheGhostEnjoyer2023](https://gamebanana.com/members/2871891) — Contributed Glue Boy and new room layouts.
-- [RandomMakesMods](https://gamebanana.com/members/3345942) — Served as a beta tester.
-- [RexHax](https://gamebanana.com/members/1720065) — Provided Office Chair inspiration.
-- [Sabeh](https://gamebanana.com/members/3984910) — Made many redesigns for items, room textures, etc.; provided Baldi voice acting.
-- [saintza4](https://gamebanana.com/members/1657511) — Created the Baldi model in Anim8or.
-- Samimod (Discord) — Contributed Faker, Cherry BSoda, Super Mystery Rooms, and more.
-- [Stepan Sychev (Baldi)](https://gamebanana.com/members/1709519) — Created the new Pencil Boy visual.
-- SunriseMan (Discord) — Provided voice acting for the female Focused Student.
-- [TABS_Dash](https://gamebanana.com/members/3259767) — Improved the chocolate texture and contributed some posters.
-- [ThadGuy9](https://gamebanana.com/members/3813004) — Created the incredible Baldi model for Blender (used by Sabeh).
-- [The Enkoded](https://gamebanana.com/members/2326750) — Contributed the Magical Student.
-- [TheCheeseGod](https://gamebanana.com/members/3574343) — Added Cheese-tle Man, helped make Mopliss, and added new Dr. Reflex room variants.
-- [TheEmeraldLegendURL](https://gamebanana.com/members/1683199) — Created the Leapy character.
-- [TXV123Ham](https://gamebanana.com/members/2446584) — Created Pran The Dancer and room layouts.
-- [uncertain_luei](https://gamebanana.com/members/1670046) — Served as a beta tester.
-- [ushla](https://gamebanana.com/members/2008801) — Made the Mopliss idea.
-- [Valentinexus](https://gamebanana.com/members/2239600) — Created the new main menu.
-- [Whiytelly Developer](https://gamebanana.com/members/2180503) — Contributed the Phawillow character and the Focus Room layout.
+
+- [Andrey2345](https://gamebanana.com/members/2016903) — contributed Hot Chocolate, the Invisibility Controller, and the Freezing event.
+- [BaldiBall](https://gamebanana.com/members/2128762) — credited for “llaB idlaB.”
+- [B-Side Skid](https://gamebanana.com/members/1879552) — developed school themes, The Watcher, elevator-music themes, new room variants/items, and beta testing.
+- [Bladifaan](https://gamebanana.com/members/3082331) — made posters, new school music, and new room layouts.
+- [BL6000](https://gamebanana.com/members/2083941) — suggested the Exit Sign idea.
+- [Blin222](https://gamebanana.com/members/3615476) — created Ser Oran, improved the cold event, and improved/added many posters.
+- [Busybody64](https://gamebanana.com/members/2661873) — contributed new room variants.
+- [Chikipi](https://gamebanana.com/members/3347390) — added new items and the Earthquake event.
+- [Cottykot](https://gamebanana.com/members/3239686) — made new posters.
+- [CrystaltheProtogen](https://gamebanana.com/members/3447015) — contributed new posters.
+- [Darksky_27](https://gamebanana.com/members/2656377) — designed Coach Dribble, made new posters, and beta tested the mod.
+- [eeveelover42069](https://gamebanana.com/members/1764838) — added the Wedge item and new chocolate/water YTPs.
+- [Eggdipie](https://gamebanana.com/members/1752530) — beta tester.
+- [ElderberryStarz](https://gamebanana.com/members/3525333) — contributed new posters.
+- [Excavator Man](https://gamebanana.com/members/3233615) — created large new room variants, decorations, and Mr. Kreye.
+- [Filename3](https://gamebanana.com/members/1703348) — suggested Pencil Boy, the Pencil item, and Chef Joe from BBIALBOE.
+- [Ghost2910776](https://gamebanana.com/members/2910776) — suggested Quiker sprites and the Crazy Clock idea.
+- [GrandGames](https://gamebanana.com/members/2094582) — contributed Stunly, Computer Room assets, the Soap item idea, light switches, and beta testing.
+- [I.AM STEEVE](https://gamebanana.com/members/2894249) — suggested Baldi’s Super Energy Drink and the Golden Quarter.
+- [ilikeoranges445](https://gamebanana.com/members/3630224) — made a new wall texture for the Abandoned Room.
+- [IrenDoesAnimations](https://gamebanana.com/members/3507219) — female voice actor.
+- [ItzChalkles](https://gamebanana.com/members/3667012) — contributed new posters.
+- [Jofitzy](https://gamebanana.com/members/2761045) — added windows in Special Rooms, the Numball popping animation, and more.
+- Junk (discord) — originated the Focus Room idea and served as ink artist.
+- [KasperMakesMods](https://gamebanana.com/members/3345942) — beta tester.
+- [L1MBO](https://gamebanana.com/members/3420539) — contributed Rotten cheese.
+- [Letspartythefunishere](https://gamebanana.com/members/3338763) — added new room variants and a large batch of items.
+- [Matiaszxxz](https://gamebanana.com/members/3991490) — created Mr. Molar and posters.
+- [Mimicry like from Times](https://gamebanana.com/members/3165945) — made new room layouts, the Past Hologram event, and Penny the Spelling Teacher.
+- [MissingTextureMeow101](https://gamebanana.com/members/1665049) — beta tester and creator of the Baldi Dev API & Level Editor.
+- [M.S.F](https://gamebanana.com/members/3356904) — created Pix Character, Glue Boy’s redesign, Bubbly, Focus Room’s side character, Quiker, Mugh, and beta tested.
+- [mystman12](https://gamebanana.com/members/1656615) — creator of the game and voice actor for Baldi and Principal of the Thing.
+- [originalyeah](https://gamebanana.com/members/3329780) — contributed new posters and room layouts.
+- [Pannichamakes](https://gamebanana.com/members/2770527) — suggested the Camera Stand character idea.
+- [PixelGuy](https://gamebanana.com/members/1713226) — programmer/developer for the mod.
+- [Playg4meyt](https://gamebanana.com/members/3372913) — added new room variants, posters, and wall texture.
+- [PurpleTheGhostEnjoyer2023](https://gamebanana.com/members/2871891) — contributed Glue Boy and new room layouts.
+- [RexHax](https://gamebanana.com/members/1720065) — provided Office Chair inspiration.
+- [Sabeh](https://gamebanana.com/members/3984910) — redesigned many items and room textures, and voiced Baldi.
+- [saintza4](https://gamebanana.com/members/1657511) — created the Baldi model in Anim8or.
+- Samimod (discord) — contributed Faker, Cherry Bsoda, Super Mystery Rooms, and more.
+- [Stepan Sychev](https://gamebanana.com/members/1709519) — created the new Pencil Boy visual.
+- SunriseMan (discord) — voice actor for the female Focused Student.
+- [TABS_Dash](https://gamebanana.com/members/3259767) — improved the chocolate texture and made posters.
+- [ThadGuy9](https://gamebanana.com/members/3813004) — created the Baldi model for Blender used by Sabeh.
+- [TheCheesyGod](https://gamebanana.com/members/3574343) — added Cheese-tle Man, helped make Mopliss, and created new Dr. Reflex room variants.
+- [TheEmeraldLegendURL](https://gamebanana.com/members/1683199) — created the Leapy character.
+- [The Enkoded](https://gamebanana.com/members/2326750) — contributed the Magical Student.
+- [TXV123Ham](https://gamebanana.com/members/2446584) — created Pran The Dancer and room layouts.
+- [uncertain_luei](https://gamebanana.com/members/1670046) — beta tester.
+- [ushla](https://gamebanana.com/members/2008801) — originated the Mopliss idea.
+- [Valentinexus](https://gamebanana.com/members/2239600) — created the new main menu.
+- [Wazkitta Naski](https://gamebanana.com/members/2180503) — created the Phawillow character and Focus Room layout.
 </details>
 
 *Side Note: The Discord usernames may be outdated.*
-
-**If you're willing to fork this project, ensure to include this list!**
 
 ## A Final Thank You
 
